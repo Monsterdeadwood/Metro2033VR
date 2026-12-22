@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download Metro 2033 VR Campaign R9](https://github.com/Monsterdeadwood/Metro2033VR/releases/download/metro2033-vr-campaign-r9/METROVR_CAMPAIGN_R9_20261217.zip)** · [Release notes](https://github.com/Monsterdeadwood/Metro2033VR/releases/tag/metro2033-vr-campaign-r9)
+>
+> This campaign build targets the original Metro 2033 (2010).
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Metro 2033 (2010) thread](https://discord.com/channels/747967102895390741/1550743551711645746)**
