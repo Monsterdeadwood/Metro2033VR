@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **[Download Metro 2033 VR Campaign R9](https://github.com/Monsterdeadwood/Metro2033VR/releases/download/metro2033-vr-campaign-r9/METROVR_CAMPAIGN_R9_20261217.zip)** · [Release notes](https://github.com/Monsterdeadwood/Metro2033VR/releases/tag/metro2033-vr-campaign-r9)
+> **[Download Metro 2033 VR Campaign R31](https://github.com/Monsterdeadwood/Metro2033VR/releases/download/metro2033-vr-campaign-r31/METROVR_CAMPAIGN_R31_HANDS.zip)** · [Release notes](https://github.com/Monsterdeadwood/Metro2033VR/releases/tag/metro2033-vr-campaign-r31)
 >
-> This campaign build targets the original Metro 2033 (2010).
+> For the original **Metro 2033 (2010)**. R31 starts with a separate copy of your campaign saves.
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Metro 2033 (2010) thread](https://discord.com/channels/747967102895390741/1550743551711645746)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> Share feedback in the game’s Flat2VR thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Metro 2033 VR" width="690">
@@ -40,8 +40,8 @@ Throw the core down a corridor. It casts light on the surroundings and ricochets
 ## Installation
 
 1. Install the original **Metro 2033** on PC.
-2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
-3. Connect PC VR, select your OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder.
+2. Extract the full ZIP to a writable folder with a short path, separate from the game installation.
+3. Start Steam and OpenXR, run **RUN.bat** and choose **Continue**. The default launcher creates and then reuses **R31_TEST**.
 
 <a name="screenshots"></a>
 
